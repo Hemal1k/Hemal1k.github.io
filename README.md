@@ -5,7 +5,7 @@ The website of the HeMi apps for Windows: https://hemal1k.github.io – plain HT
 | File | Page |
 |---|---|
 | `index.html` | All projects and the FAQ |
-| `hemilauncher.html`, `hemidock.html`, `hemipix.html`, `hemiunlocker.html`, `hemipad.html`, `hemimizer.html`, `hemitube.html`, `hemidark.html` | One page per project; the download buttons point to `releases/latest/download/<file>` of its repository |
+| `hemilauncher.html`, `hemidock.html`, `hemipix.html`, `hemiunlocker.html`, `hemipad.html`, `hemimizer.html`, `hemitube.html` | One page per project; the download buttons point to `releases/latest/download/<file>` of its repository |
 | `about.html` | Privacy and security: the rules of the apps, what goes online, where the settings are, safe downloads, this website |
 | `code-signing.html` | An old address: redirects to `about.html` |
 | `assets/style.css` | The look (Automatic / Light / Dark) |

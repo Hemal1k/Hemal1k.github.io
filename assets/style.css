@@ -241,7 +241,4 @@ a.sketch:hover { text-decoration: none; border-color: var(--accent); }
 @media (max-width: 600px) { .theme-switch span { display: none; } .theme-switch { padding: 7px; } }
 
 
-/* "Other" under the apps: HeMi Dark is skins, not an app */
-
-/* the launcher sketch: "Other" above HeMi Dark (skins, not an app), as in the app */
 /* "Other" folded: a click unfolds it */

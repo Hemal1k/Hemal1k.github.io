@@ -64,7 +64,6 @@
         </ul>
         No analytics, no telemetry, no remote code; it never votes and sends nothing else.
       </td></tr>
-      <tr><td>HeMi Dark</td><td>Nothing – it is a set of skin files for VLC, not a program.</td></tr>
       <tr><td>HeMiDock</td><td>
         Only these, and only for the feature that needs them:
         <ul>
@@ -89,7 +88,6 @@
       <tr><td>HeMiMizer</td><td>Everything in the folder <code>HeMiMizer data</code> next to <code>HeMiMizer.exe</code>: the backup (settings, installers, your folders). Its own settings are in <code>%AppData%\HeMi\HeMiMizer\Config</code> (its log in <code>Logs</code>). <b>Done</b> at the end removes HeMiMizer and everything it put on the new PC – nothing of it stays.</td></tr>
       <tr><td>HeMi Launcher</td><td><code>%AppData%\HeMi\HeMiLauncher\Config\settings.ini</code>; for the other HeMi apps it notes where it is (<code>HKCU\Software\HeMi\HeMiLauncher</code>) and which updates it found (in the same folder).</td></tr>
       <tr><td>HeMiTube</td><td>In your browser's own storage (synced with your browser account if you use sync); export and import as JSON in its settings.</td></tr>
-      <tr><td>HeMi Dark</td><td>Installed by HeMi Launcher: <code>%AppData%\vlc\skins\HeMiDark</code>; the skin chosen is written to the settings of VLC (<code>%AppData%\vlc\vlcrc</code> – a copy as it was before is kept next to it).</td></tr>
       <tr><td>HeMiUnlocker</td><td>Its look and language in <code>%AppData%\HeMi\HeMiUnlocker\Config\appearance.ini</code>; the optional File Explorer submenu in <code>HKCU\Software\Classes</code> (and, for the notifications of “Unlock”, its name and icon); after <b>Take ownership</b> the previous owners and permissions in <code>%ProgramData%\HeMi\HeMiUnlocker\ownership-undo</code>, so that <b>Undo</b> can put them back.</td></tr>
       <tr><td>The programs</td><td>The installer asks: just for you (<code>%AppData%\HeMi\&lt;app&gt;</code>, its settings in the subfolder <code>Config</code>, no administrator rights) or for all users (<code>Program Files\HeMi\&lt;app&gt;</code>) – one HeMi folder, like the settings, x64 or ARM64. Uninstalling asks whether to delete the settings or keep them. The portable versions run from any folder.</td></tr>
     </table>
@@ -113,7 +111,7 @@
   <section class="prose">
     <h2>Problems and questions</h2>
     <ul>
-      <li><b>Bugs and ideas:</b> the Issues page of the project (<a href="https://github.com/Hemal1k/HeMiLauncher/issues">HeMi Launcher</a>, <a href="https://github.com/Hemal1k/HeMiDock/issues">HeMiDock</a>, <a href="https://github.com/Hemal1k/HeMiPix/issues">HeMiPix</a>, <a href="https://github.com/Hemal1k/HeMiUnlocker/issues">HeMiUnlocker</a>, <a href="https://github.com/Hemal1k/HeMiPad/issues">HeMiPad</a>, <a href="https://github.com/Hemal1k/HeMiDark/issues">HeMi Dark</a>, <a href="https://github.com/Hemal1k/HeMiMizer/issues">HeMiMizer</a>, <a href="https://github.com/Hemal1k/HeMiTube/issues">HeMiTube</a>).</li>
+      <li><b>Bugs and ideas:</b> the Issues page of the project (<a href="https://github.com/Hemal1k/HeMiLauncher/issues">HeMi Launcher</a>, <a href="https://github.com/Hemal1k/HeMiDock/issues">HeMiDock</a>, <a href="https://github.com/Hemal1k/HeMiPix/issues">HeMiPix</a>, <a href="https://github.com/Hemal1k/HeMiUnlocker/issues">HeMiUnlocker</a>, <a href="https://github.com/Hemal1k/HeMiPad/issues">HeMiPad</a>, <a href="https://github.com/Hemal1k/HeMiMizer/issues">HeMiMizer</a>, <a href="https://github.com/Hemal1k/HeMiTube/issues">HeMiTube</a>).</li>
       <li><b>A security problem:</b> please report it privately – the Security tab of the project → <i>Report a vulnerability</i> – not as a public issue.</li>
       <li><b>License:</b> MIT – free to use, change and share. The apps come without warranty, so keep a backup of anything important as always.</li>
     </ul>
